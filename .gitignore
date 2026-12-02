@@ -1,0 +1,8 @@
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+build_models/
+app/src/main/assets/models/*.onnx
+app/release.keystore

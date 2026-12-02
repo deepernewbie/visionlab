@@ -1,0 +1,54 @@
+# Endüstriyel mod için nesne listesi.
+# Her satır:  İngilizce tarif = Ekranda görünecek Türkçe ad
+# Yapay zekâ İngilizce tarifi okur; listeyi değiştirip tekrar Push yapın, model yeniden üretilir.
+# Kısa ve somut tarifler en iyi sonucu verir ("coin", "hex bolt", "blue plastic bottle cap").
+# 60 satırın altında tutun; liste uzadıkça her nesnenin doğruluğu biraz düşer.
+
+coin = Madeni para
+screw = Vida
+bolt = Cıvata
+hex nut = Somun
+washer = Pul
+nail = Çivi
+gear = Dişli
+ball bearing = Rulman
+spring = Yay
+rivet = Perçin
+pipe = Boru
+cable = Kablo
+electrical connector = Konnektör
+circuit board = Devre kartı
+microchip = Çip
+battery = Pil
+capacitor = Kondansatör
+led = LED
+bottle = Şişe
+bottle cap = Şişe kapağı
+can = Kutu (teneke)
+cardboard box = Karton kutu
+pallet = Palet
+label = Etiket
+barcode = Barkod
+qr code = QR kod
+pill = Tablet / hap
+wrench = İngiliz anahtarı
+screwdriver = Tornavida
+hammer = Çekiç
+pliers = Pense
+drill = Matkap
+tape measure = Şerit metre
+glove = Eldiven
+safety helmet = Baret
+safety vest = Reflektörlü yelek
+person = İnsan
+forklift = Forklift
+fire extinguisher = Yangın söndürücü
+crack = Çatlak
+scratch = Çizik
+rust = Pas
+dent = Ezik
+stain = Leke
+hole = Delik
+key = Anahtar
+pen = Kalem
+mobile phone = Telefon
